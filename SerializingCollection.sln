@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SerializingCollection", "SerializingCollection.csproj", "{1A7694A5-748A-4050-8E25-FC84347FEC2F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1A7694A5-748A-4050-8E25-FC84347FEC2F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1A7694A5-748A-4050-8E25-FC84347FEC2F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1A7694A5-748A-4050-8E25-FC84347FEC2F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1A7694A5-748A-4050-8E25-FC84347FEC2F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F768B516-E3FF-41D7-ACFA-82525FAD51B0}
+	EndGlobalSection
+EndGlobal
